@@ -1,0 +1,16 @@
+/build*/
+/out/
+/install*/
+/.cxx/
+/.gradle/
+/local.properties
+/third_party/pinocchio/
+/vcpkg_installed/
+/.cache/
+compile_commands.json
+*.apk
+*.aab
+*.so
+*.dylib
+*.dll
+*.log

@@ -1,0 +1,28 @@
+{
+  "name": "pinocchio-android-wrapper",
+  "version-string": "0.1.0",
+  "dependencies": [
+    "eigen3",
+    {
+      "name": "boost-filesystem"
+    },
+    {
+      "name": "boost-foreach"
+    },
+    {
+      "name": "boost-math"
+    },
+    {
+      "name": "boost-asio"
+    },
+    {
+      "name": "boost-iostreams"
+    },
+    {
+      "name": "boost-serialization"
+    },
+    {
+      "name": "gtest"
+    }
+  ]
+}
